@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Hi, I'm Shree Gowda S P  
 
-<!--
-**Shree-Gowda/Shree-Gowda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Bengaluru, India  
+📞 9663702322  
+✉️ [shreegowda138@gmail.com](mailto:shreegowda138@gmail.com)  
+🔗 [LinkedIn](http://www.linkedin.com/in/shree-gowda-s-p-a1188)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Education  
+**Information Science and Engineering** — *RNSIT, Bengaluru*  
+_Expected Graduation: August 2025_  
+**GPA:** 8.6  
+
+---
+
+## 🧑‍💻 Profile  
+Hardworking college student seeking employment opportunities.  
+Bringing forth a motivated attitude and a variety of skills. Adept in social media platforms and office technology programs, committed to utilizing my skills to further the mission of an organization.
+
+---
+
+## 🛠️ Skills  
+- **MySQL:** Beginner  
+- **HTML / CSS / JavaScript:** Skillful  
+- **Git & GitHub:** Skillful  
+
+---
+
+## 🌐 Languages  
+- English — Very good command  
+- Hindi — Very good command  
+- Kannada — Native speaker  
+
+---
+
+## 📚 Courses & Training  
+- **Fullstack Web Development** — *Apna College* (Jan 2025 – Present)
+
+---
+
+💡 *Feel free to connect with me on [LinkedIn](http://www.linkedin.com/in/shree-gowda-s-p-a1188) or check out my repositories to see what I’m currently working on!*
