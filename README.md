@@ -11,7 +11,7 @@
 ## 🙋‍♂️ About Me
 
 * 🎓 Pursuing **Information Science & Engineering** at RNSIT, Bengaluru (**GPA: 8.6**)
-* 🌱 Currently learning **Fullstack Web Development (MEARN)**
+* 🌱 Currently learning **Fullstack Web Development (MERN)**
 * 💡 Interested in **Web Technologies, Open Source, and Emerging Tech**
 * 📈 Motivated to contribute to **impactful projects** and grow as a **developer**
 * ⚡ Fun Fact: *I learn something new every single day* ✨
