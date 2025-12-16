@@ -10,13 +10,22 @@
 
 ## 🙋‍♂️ About Me
 
-* 🎓 Pursuing **Information Science & Engineering** at RNSIT, Bengaluru (**GPA: 8.6**)
-* 🌱 Currently learning **Fullstack Web Development (MERN)**
-* 💡 Interested in **Web Technologies, Open Source, and Emerging Tech**
-* 📈 Motivated to contribute to **impactful projects** and grow as a **developer**
-* ⚡ Fun Fact: *I learn something new every single day* ✨
+* 🎓 Information Science & Engineering student at RNSIT, Bengaluru (GPA: 8.6)
+* 💻 MERN stack developer with interest in **agentic AI & developer tooling**
+* 🧠 Actively exploring **AI-powered documentation and automation tools**
+* 🌍 Open-source contributor focused on **clean code, docs, and DX**
+* 🚀 GSoC 2026 aspirant, building in public and contributing consistently
+* ⚡ Actively building and contributing every week
 
 ---
+
+## 📌 Current Focus
+
+- Building **MERN-based tools**
+- Exploring **agentic AI workflows**
+- Improving **documentation & developer experience**
+- Contributing to open-source projects consistently
+
 
 ## 🛠️ Tech Stack
 
@@ -63,6 +72,17 @@
 </table>
 
 ---
+
+## 📂 Featured Projects
+
+- 🔹 **AI Documentation Generator**  
+  MERN-based tool that analyzes repositories and generates structured documentation.
+
+- 🔹 **Fullstack Web App**  
+  Authentication, REST APIs, and clean frontend architecture.
+
+*(More projects and open-source contributions coming soon)*  
+
 
 ## 📊 GitHub Stats
 
