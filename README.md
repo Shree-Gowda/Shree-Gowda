@@ -14,7 +14,6 @@
 * 💻 MERN stack developer with interest in **agentic AI & developer tooling**
 * 🧠 Actively exploring **AI-powered documentation and automation tools**
 * 🌍 Open-source contributor focused on **clean code, docs, and DX**
-* 🚀 GSoC 2026 aspirant, building in public and contributing consistently
 * ⚡ Actively building and contributing every week
 
 ---
